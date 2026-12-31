@@ -1,0 +1,18 @@
+# Frame Feature
+
+> Founder-led web design and React/TypeScript development studio building high-converting websites and interactive 3D digital experiences.
+
+## Services
+- **Conversion-First Websites**: Custom React & TypeScript sites delivered in 3–5 weeks.
+- **Interactive Product Experiences**: 60fps WebGL/Canvas and cursor-tracking animations.
+- **Full-Stack Web Apps & Landing Systems**: Scalable frontends and CMS workflows.
+
+## Key Links
+- [Home](https://framefeature.com/)
+- [Work / Case Studies](https://framefeature.com/#work)
+- [Services](https://framefeature.com/#services)
+- [About the Founder](https://framefeature.com/#about)
+- [Contact](https://framefeature.com/#contact)
+
+## Contact
+- Email: hello@framefeature.com

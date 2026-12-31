@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-GQL5D3MF1Y"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GQL5D3MF1Y');
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Frame Feature — Founder-Led Web Design &amp; High-Converting React Studio</title>
@@ -40,17 +48,17 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
+        "@type": "Organization",
         "name": "Frame Feature",
         "url": "https://framefeature.com",
+        "logo": "https://framefeature.com/frames/center.webp",
         "email": "hello@framefeature.com",
-        "description": "Founder-led web design and React/TypeScript development studio building high-converting websites and interactive digital experiences.",
-        "serviceType": [
-          "Custom Web Design",
-          "React & TypeScript Development",
-          "Interactive 3D & Canvas Experiences",
-          "Conversion Rate Optimization"
-        ]
+        "sameAs": [
+          "https://github.com/AMADMVC/firehouse",
+          "https://www.linkedin.com/",
+          "https://www.instagram.com/"
+        ],
+        "description": "Founder-led web design and React/TypeScript development studio building high-converting websites and interactive digital experiences."
       }
     </script>
     <script type="application/ld+json">
@@ -77,8 +85,24 @@
         ]
       }
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Custom Web Design & React Development",
+        "provider": {
+          "@type": "Organization",
+          "name": "Frame Feature"
+        },
+        "serviceType": "Web Design & Development"
+      }
+    </script>
   </head>
   <body>
+    <noscript>
+      <h1>We Build High-Converting Websites &amp; Digital Experiences for Brands That Want to Stand Out.</h1>
+      <p>Frame Feature is a founder-led web design and React development studio. Contact: hello@framefeature.com</p>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

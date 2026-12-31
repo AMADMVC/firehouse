@@ -75,6 +75,9 @@ export function LandingSections() {
             <img
               src="/frames/center.webp"
               alt="Founder of Frame Feature"
+              width={1280}
+              height={720}
+              loading="lazy"
               style={{
                 width: '100%',
                 maxWidth: '420px',
@@ -387,6 +390,9 @@ export function LandingSections() {
           </div>
 
           <form
+            // @ts-expect-error WebMCP form attributes
+            toolname="book_consultation"
+            tooldescription="Submit a project inquiry or book a free consultation with Frame Feature."
             onSubmit={(e) => {
               e.preventDefault();
               setSubmitted(true);

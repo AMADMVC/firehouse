@@ -1,0 +1,14 @@
+{
+  "name": "Frame Feature",
+  "version": "1.0.0",
+  "description": "Founder-led web design and React development studio.",
+  "endpoint": "https://framefeature.com/",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "book_consultation",
+        "description": "Submit a project inquiry or book a free consultation with Frame Feature."
+      }
+    ]
+  }
+}
